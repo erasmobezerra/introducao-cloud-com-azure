@@ -2,6 +2,8 @@
 
 A computação em nuvem representa uma mudança fundamental na forma como recursos de TI são consumidos. Em vez de depender de infraestrutura física local, empresas e usuários podem acessar serviços sob demanda pela internet. O Microsoft Azure é uma das plataformas líderes nesse setor, oferecendo uma gama de soluções para diferentes necessidades.
 
+---
+
 ### 🏗️ Modelos de Implantação em Nuvem
 
 A escolha do modelo de nuvem depende dos requisitos de segurança, controle e escalabilidade:
@@ -12,39 +14,96 @@ A escolha do modelo de nuvem depende dos requisitos de segurança, controle e es
 
 - **Nuvem Híbrida**: Combina os dois modelos, permitindo que dados sensíveis fiquem na nuvem privada enquanto aplicações menos críticas operam na nuvem pública. Exemplo: uma empresa que mantém seu banco de dados de clientes em uma VM privada e usa o Azure para análise de dados em larga escala.
 
+---
+
 ### 💸 CapEx vs. OpEx: Mudança no Modelo de Investimento
 
 - **CapEx (Capital Expenditure)**: Refere-se ao investimento em ativos físicos, como servidores e data centers. Exige planejamento de longo prazo e manutenção constante.
 
 - **OpEx (Operational Expenditure)**: Permite pagar apenas pelo que se usa, como serviços de armazenamento ou processamento em nuvem. Essa abordagem é mais flexível e favorece a inovação, pois reduz barreiras de entrada.
 
-### 🚀 Benefícios Estratégicos da Nuvem
+---
 
-A adoção da nuvem traz vantagens que vão além da economia:
+### Documentação oficial para consulta:
 
-- **Alta Disponibilidade**: Azure oferece garantias de funcionamento contínuo por meio de SLAs. Isso significa que os serviços estarão disponíveis na maior parte do tempo, com compensações em caso de falhas.
-
-- **Escalabilidade e Elasticidade**: Recursos podem ser aumentados ou reduzidos automaticamente. Por exemplo, uma loja virtual pode escalar seu ambiente durante a Black Friday e retornar ao normal depois.
-
-- **Confiabilidade**: A infraestrutura global do Azure permite replicação de dados e tolerância a falhas. Mesmo que um data center enfrente problemas, outro assume a operação.
-
-- **Previsibilidade**: Com ferramentas de monitoramento e cobrança detalhada, é possível prever gastos e ajustar o uso conforme o orçamento.
-
-- **Segurança**: Azure adota o modelo de responsabilidade compartilhada. A Microsoft protege a infraestrutura, enquanto o cliente é responsável pela configuração correta dos serviços. Recursos como Azure Security Center ajudam a identificar vulnerabilidades.
-
-- **Governança**: Políticas de acesso, conformidade e auditoria podem ser aplicadas com facilidade. Isso é essencial para atender normas como LGPD e ISO 27001.
-
-- **Gerenciabilidade**: O Azure pode ser administrado via portal web, linha de comando (CLI), PowerShell ou APIs. Isso permite automação e integração com ferramentas de DevOps.
-
-### 🖥️ Máquinas Virtuais e SLA: Garantia de Disponibilidade
-
-A forma como as VMs são configuradas impacta diretamente na disponibilidade do serviço:
-
-- **VM única com disco premium**: Oferece SLA de 99,9%, adequada para aplicações não críticas.
-
-- **Conjunto de disponibilidade (Availability Set)**: Agrupa VMs em diferentes racks físicos, protegendo contra falhas de hardware e atualizações simultâneas. SLA de 99,95%.
-
-- **Zonas de disponibilidade (Availability Zones)**: Distribui VMs entre diferentes data centers dentro da mesma região, garantindo redundância geográfica. SLA de 99,99%, ideal para aplicações críticas como sistemas bancários ou plataformas de e-commerce.
+https://learn.microsoft.com/training/modules/describe-cloud-compute/2-introduction-cloud-compute 
+https://learn.microsoft.com/training/modules/describe-cloud-compute/3-what-cloud-compute 
+https://learn.microsoft.com/training/modules/describe-cloud-compute/5-define-cloud-models 
+https://learn.microsoft.com/training/modules/describe-cloud-compute/5-define-cloud-models 
 
 ---
 
+### 🚀 Benefícios Estratégicos da Nuvem
+
+**Disponibilidade**
+
+- A alta disponibilidade se concentra em garantir a disponibilidade máxima, independentemente de interrupções ou eventos que possam ocorrer
+- O Azure é um ambiente de nuvem altamente disponível com garantias de tempo de atividade, dependendo do serviço. 
+- Essas garantias fazem parte dos SLAs (Contratos de Nível de Serviço).
+Escalabilidade
+
+**Escalabilidade**
+
+- A escalabilidade refere-se à capacidade de ajustar recursos para atender à demanda. 
+- A capacidade de escalar significa que você poderá adicionar mais recursos para lidar melhor com o aumento da demanda.
+- Com a escala vertical, se você estivesse desenvolvendo um aplicativo e precisasse de mais capacidade de processamento, poderia escalar verticalmente para adicionar mais CPUs ou RAM à máquina virtual. 
+
+**Elasticidade**
+
+- Com a elasticidade, se você experimentasse um salto repentino acentuado na demanda, seus recursos implantados poderiam ser expandidos (automaticamente ou manualmente).
+- Por exemplo, você pode adicionar máquinas virtuais ou contêineres por meio da expansão. 
+- Da mesma forma, se houver uma queda significativa na demanda, os recursos implantados poderão ser reduzidos horizontalmente (de maneira automática ou manual).
+
+**Confiabilidade**
+
+- Devido ao design descentralizado, a nuvem naturalmente dá suporte a uma infraestrutura confiável e resiliente. 
+- Com um design descentralizado, a nuvem permite que você tenha recursos implantados em várias regiões do mundo.
+- Com essa escala global, mesmo que ocorra um evento catastrófico em uma região, as outras regiões ainda estarão em funcionamento. 
+Previsibilidade
+- A previsibilidade na nuvem permite que você avance com confiança, seja no desempenho ou no custo. Ambas são influenciadas pelo Microsoft Azure Well-Architected Framework. 
+
+**Segurança**
+
+- A nuvem oferece ferramentas de segurança que atendem às necessidades dos clientes mas, é importante lembrar que a implementação de muitas delas devem ser realizadas pelo cliente. 
+- Se você quiser o controle máximo da segurança, a infraestrutura como serviço fornecerá recursos físicos, mas permitirá que você gerencie os sistemas operacionais e o software instalado, incluindo aplicação de patches e manutenção. 
+- Se você quiser que a aplicação de patches e a manutenção sejam tratadas automaticamente, as implantações de plataforma como serviço ou software como serviço podem ser as melhores estratégias de nuvem para você.
+
+**Governança**
+
+- A auditoria baseada em nuvem ajuda a sinalizar qualquer recurso que esteja fora de conformidade com seus padrões corporativos e fornece estratégias de mitigação
+- Dependendo do seu modelo operacional, patches de software e atualizações também podem ser aplicados automaticamente, o que ajuda na governança e na segurança.
+- Ao estabelecer uma presença de governança o mais cedo possível, você poderá manter sua presença de nuvem atualizada, protegida e bem gerenciada.
+
+
+**Gerenciabilidade**
+
+Um dos principais benefícios da computação em nuvem são as opções de capacidade de gerenciamento. Há dois tipos de capacidade de gerenciamento para computação em nuvem que você aprenderá nesta série e ambos trazem excelentes benefícios.
+
+O gerenciamento da nuvem diz respeito a gerenciar seus recursos de nuvem. Por exemplo:
+- Escalar automaticamente a implantação de recursos com base na necessidade.
+- Implantar recursos com base em um modelo pré-configurado, removendo a necessidade de configuração manual.
+
+O gerenciamento na nuvem diz respeito à maneira de gerenciar seu ambiente de nuvem e seus recursos. Por exemplo:
+- Por meio de um portal da Web.
+- Usando uma interface de linha de comando.
+- Usando APIs.
+- Usando o PowerShell.
+
+---
+
+### 🖥️ Máquinas Virtuais e SLA: Garantia de Disponibilidade
+
+A relação entre o Acordo de Nível de Serviço (SLA) da Azure e a criação de máquinas virtuais (VMs) é fundamental para garantir a disponibilidade e a confiabilidade das suas aplicações. Em essência, o SLA define o nível de compromisso que a Microsoft oferece sobre o tempo de atividade das VMs, e você, como usuário, precisa configurar suas VMs de forma que elas se alinhem a esse compromisso para que possa se beneficiar da garantia.
+
+- **VM única com disco premium**: Oferece SLA de 99,9%, adequada para aplicações não críticas. Se você usa discos padrão, a Microsoft não garante o tempo de atividade da VM. Esse percentual de 99,9% significa que sua VM não deve ficar indisponível por mais de 8 horas e 45 minutos em um ano inteiro. É uma boa opção para ambientes de desenvolvimento ou teste, que não exigem alta disponibilidade.
+
+- **Conjunto de disponibilidade (Availability Set)**: Agrupa VMs em diferentes racks físicos, protegendo contra falhas de hardware e atualizações simultâneas. SLA de 99,95%. Para cargas de trabalho de produção ou aplicações críticas, um SLA de 99,95% é mais adequado. Para alcançar esse nível, você precisa colocar suas VMs em um conjunto de disponibilidade (Availability Set). Ao fazer isso, a Azure garante que as VMs desse conjunto estarão em domínios de falha e de atualização separados. Isso protege suas aplicações contra falhas em um único servidor ou em um rack inteiro, bem como contra interrupções causadas por manutenções agendadas
+
+- **Zonas de disponibilidade (Availability Zones)**: Distribui VMs entre diferentes data centers dentro da mesma região, garantindo redundância geográfica. SLA de 99,99%, ideal para aplicações críticas como sistemas bancários ou plataformas de e-commerce. Para se qualificar para isso, você deve implantar suas VMs em zonas de disponibilidade (Availability Zones). Essas zonas são locais físicos e independentes dentro de uma mesma região do Azure, com energia, resfriamento e redes próprios. Se você distribuir suas VMs entre pelo menos duas zonas de disponibilidade, uma falha em uma zona não afetará as VMs nas outras.
+
+![alt text](image.png)
+
+
+### 🖥️ Criando máquinas virtuais na azure
+
+https://learn.microsoft.com/pt-br/azure/virtual-machines/windows/quick-create-portal
