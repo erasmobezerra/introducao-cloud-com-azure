@@ -104,6 +104,36 @@ A relação entre o Acordo de Nível de Serviço (SLA) da Azure e a criação de
 ![alt text](image.png)
 
 
-### 🖥️ Criando máquinas virtuais na azure
 
-https://learn.microsoft.com/pt-br/azure/virtual-machines/windows/quick-create-portal
+
+## 🖥️ Criando Máquinas Virtuais no Azure
+
+Máquinas Virtuais (VMs) no Azure são ambientes computacionais que simulam um computador físico, permitindo executar sistemas operacionais e aplicações de forma isolada e escalável. Elas são ideais para hospedar servidores, testar softwares ou migrar cargas de trabalho locais para a nuvem.
+
+No portal do Azure, é possível criar uma VM em poucos passos:
+- Escolher o sistema operacional (Windows ou Linux).
+- Definir tamanho, região e tipo de disco.
+- Configurar rede, segurança e autenticação.
+- Após a criação, a VM pode ser acessada remotamente via RDP ou SSH.
+
+Esse processo oferece flexibilidade, alta disponibilidade e controle sobre o ambiente virtual, sem a necessidade de manter infraestrutura física.
+
+🔗 Saiba mais: [Guia oficial da Microsoft](https://learn.microsoft.com/pt-br/azure/virtual-machines/windows/quick-create-portal)
+
+---
+
+## 🗄️ Criando um Banco de Dados SQL do Azure
+
+O Banco de Dados SQL do Azure é uma solução de banco de dados relacional baseada na tecnologia do SQL Server, oferecida como serviço (PaaS). Ele permite armazenar, consultar e gerenciar dados com alta disponibilidade, escalabilidade automática e segurança integrada.
+
+Ao criar um banco de dados SQL no portal do Azure, você:
+- Define o nome do servidor lógico e do banco.
+- Escolhe a camada de desempenho (DTU ou vCore).
+- Configura regras de firewall e autenticação.
+- Após a criação, pode conectar-se ao banco via ferramentas como SQL Server Management Studio (SSMS) ou Visual Studio.
+
+Essa abordagem elimina a necessidade de gerenciar hardware ou instalar software, permitindo foco total na aplicação e nos dados.
+
+🔗 Saiba mais: [Guia oficial da Microsoft](https://learn.microsoft.com/pt-br/azure/azure-sql/database/single-database-create-quickstart?view=azuresql&tabs=azure-portal)
+
+---
