@@ -31,9 +31,12 @@ https://learn.microsoft.com/training/modules/describe-cloud-compute/3-what-cloud
 https://learn.microsoft.com/training/modules/describe-cloud-compute/5-define-cloud-models 
 https://learn.microsoft.com/training/modules/describe-cloud-compute/5-define-cloud-models 
 
----
+<br> <br>
 
-### 🚀 Benefícios Estratégicos da Nuvem
+# 🚀 Benefícios Estratégicos da Nuvem
+
+Os benefícios estratégicos da nuvem vão muito além da economia de custos. Eles impactam diretamente a agilidade, segurança, escalabilidade e inovação das organizações, tornando a nuvem uma aliada essencial na transformação digital. Aqui estão os principais:
+
 
 **Disponibilidade**
 
@@ -89,9 +92,29 @@ O gerenciamento na nuvem diz respeito à maneira de gerenciar seu ambiente de nu
 - Usando APIs.
 - Usando o PowerShell.
 
----
+<br> <br>
 
-### 🖥️ Máquinas Virtuais e SLA: Garantia de Disponibilidade
+# Acordo de Nível de Serviço (SLA)
+
+O Acordo de Nível de Serviço (SLA) é um compromisso formal entre o provedor de serviços de nuvem (como o Microsoft Azure) e o cliente, que define os níveis mínimos de qualidade, disponibilidade e desempenho que o serviço deve oferecer.
+
+![alt text](image.png)
+
+## 📜 O que o SLA garante?
+
+- **Disponibilidade**: Percentual de tempo em que o serviço estará acessível e funcional. Por exemplo, um SLA de 99,9% significa que o serviço pode ficar indisponível por no máximo 43 minutos por mês.
+- **Desempenho**: Tempo de resposta, capacidade de processamento e escalabilidade.
+- **Suporte**: Tempo de resposta para chamados técnicos e canais de atendimento.
+- **Compensações**: Se o SLA não for cumprido, o cliente pode receber créditos ou descontos conforme as políticas do provedor.
+
+## 📌 Por que o SLA é importante?
+
+- Ajuda a **avaliar riscos** e escolher o serviço mais adequado para aplicações críticas.
+- Garante **transparência** entre cliente e provedor.
+- Serve como base para **auditorias e conformidade** com normas como ISO, LGPD e PCI-DSS.
+
+
+## 🖥️ Máquinas Virtuais e SLA: Garantia de Disponibilidade
 
 A relação entre o Acordo de Nível de Serviço (SLA) da Azure e a criação de máquinas virtuais (VMs) é fundamental para garantir a disponibilidade e a confiabilidade das suas aplicações. Em essência, o SLA define o nível de compromisso que a Microsoft oferece sobre o tempo de atividade das VMs, e você, como usuário, precisa configurar suas VMs de forma que elas se alinhem a esse compromisso para que possa se beneficiar da garantia.
 
@@ -101,12 +124,101 @@ A relação entre o Acordo de Nível de Serviço (SLA) da Azure e a criação de
 
 - **Zonas de disponibilidade (Availability Zones)**: Distribui VMs entre diferentes data centers dentro da mesma região, garantindo redundância geográfica. SLA de 99,99%, ideal para aplicações críticas como sistemas bancários ou plataformas de e-commerce. Para se qualificar para isso, você deve implantar suas VMs em zonas de disponibilidade (Availability Zones). Essas zonas são locais físicos e independentes dentro de uma mesma região do Azure, com energia, resfriamento e redes próprios. Se você distribuir suas VMs entre pelo menos duas zonas de disponibilidade, uma falha em uma zona não afetará as VMs nas outras.
 
-![alt text](image.png)
+<br> <br>
 
+# ☁️ Principais modelos de serviços de nuvem
 
+Os Serviços de nuvem são recursos de tecnologia — como servidores, armazenamento, bancos de dados, redes, software e inteligência artificial — que são entregues pela internet, sob demanda, geralmente em modelo de pagamento conforme o uso.
 
+Em vez de manter servidores físicos e infraestrutura local, empresas e usuários podem acessar esses serviços de forma remota, escalável e segura, por meio de provedores como Microsoft Azure, Amazon Web Services (AWS) e Google Cloud Platform (GCP).
 
-## 🖥️ Criando Máquinas Virtuais no Azure
+Dito isso, existem três principais modelos de serviços de nuvem no mercado: IaaS – Infraestrutura como Serviço, PaaS – Plataforma como Serviço e SaaS – Software como Serviço.
+
+![alt text](image-1.png)
+
+### 🏗️ IaaS – Infraestrutura como Serviço
+
+Crie uma infraestrutura de TI com pagamento conforme o uso, alugando servidores, máquinas virtuais, armazenamento, redes e sistemas operacionais de um provedor de nuvem.
+
+- O serviço de nuvem mais **flexível**
+- Você **configura e gerencia** o hardware para seu aplicativo
+
+### 🧪 PaaS – Plataforma como Serviço
+
+Fornece um ambiente para a **criação, teste e implantação** de aplicativos de software, sem a necessidade de gerenciar a infraestrutura subjacente.
+
+- Focado no **desenvolvimento de aplicativos**
+- O **gerenciamento da plataforma** é realizado pelo provedor de nuvem
+
+### 🧑‍💻 SaaS – Software como Serviço
+
+Os usuários se conectam e usam aplicativos baseados em nuvem pela Internet — como Microsoft Office 365, email e calendários.
+
+- Modelo de preço de **pagamento conforme o uso**
+- Os usuários pagam pelo software que utilizam em um **modelo de assinatura**
+
+<br> <br>
+
+# 🔐 Responsabilidade Compartilhada na Nuvem
+
+A responsabilidade compartilhada é um modelo que define **quem cuida de quê** entre o **cliente** e o **provedor de nuvem** (como o Microsoft Azure). Essa divisão varia conforme o tipo de serviço contratado: **IaaS**, **PaaS** ou **SaaS**.
+
+Essa divisão de responsabilidades evita falhas por má configuração, ajuda a entender os limites de atuação de cada parte e facilita auditorias e conformidade com normas como LGPD, ISO 27001 e HIPAA.
+
+![alt text](image-2.png)
+
+### 🏗️ IaaS – Infraestrutura como Serviço
+
+Neste modelo, o provedor oferece a infraestrutura básica (servidores, rede, armazenamento), e o cliente é responsável por configurar e gerenciar o restante.
+
+**Responsabilidades do cliente:**
+- Sistema operacional
+- Aplicações
+- Configuração de rede
+- Controle de acesso
+- Proteção de dados e backups
+
+**Responsabilidades do provedor:**
+- Infraestrutura física
+- Virtualização
+- Armazenamento e rede
+- Segurança física dos data centers
+
+---
+
+### 🧪 PaaS – Plataforma como Serviço
+
+O provedor gerencia a plataforma completa, e o cliente foca no desenvolvimento e operação dos aplicativos.
+
+**Responsabilidades do cliente:**
+- Código da aplicação
+- Dados e lógica de negócio
+- Configuração de autenticação
+
+**Responsabilidades do provedor:**
+- Sistema operacional
+- Middleware e banco de dados
+- Infraestrutura e escalabilidade
+
+---
+
+### 🧑‍💻 SaaS – Software como Serviço
+
+O provedor entrega o software pronto para uso, e o cliente apenas gerencia o acesso e os dados inseridos.
+
+**Responsabilidades do cliente:**
+- Gerenciamento de usuários
+- Dados armazenados
+- Controle de acesso
+
+**Responsabilidades do provedor:**
+- Aplicação e sistema operacional
+- Infraestrutura completa
+- Segurança, conformidade e disponibilidade
+
+<br> <br>
+
+# 🖥️ Criando Máquinas Virtuais no Azure
 
 Máquinas Virtuais (VMs) no Azure são ambientes computacionais que simulam um computador físico, permitindo executar sistemas operacionais e aplicações de forma isolada e escalável. Elas são ideais para hospedar servidores, testar softwares ou migrar cargas de trabalho locais para a nuvem.
 
@@ -120,9 +232,10 @@ Esse processo oferece flexibilidade, alta disponibilidade e controle sobre o amb
 
 🔗 Saiba mais: [Guia oficial da Microsoft](https://learn.microsoft.com/pt-br/azure/virtual-machines/windows/quick-create-portal)
 
----
 
-## 🗄️ Criando um Banco de Dados SQL do Azure
+<br> <br>
+
+# 🗄️ Criando um Banco de Dados SQL do Azure
 
 O Banco de Dados SQL do Azure é uma solução de banco de dados relacional baseada na tecnologia do SQL Server, oferecida como serviço (PaaS). Ele permite armazenar, consultar e gerenciar dados com alta disponibilidade, escalabilidade automática e segurança integrada.
 
@@ -136,4 +249,3 @@ Essa abordagem elimina a necessidade de gerenciar hardware ou instalar software,
 
 🔗 Saiba mais: [Guia oficial da Microsoft](https://learn.microsoft.com/pt-br/azure/azure-sql/database/single-database-create-quickstart?view=azuresql&tabs=azure-portal)
 
----
