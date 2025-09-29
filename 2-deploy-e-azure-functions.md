@@ -218,12 +218,3 @@ A Microsoft documenta como escolher entre eles: CLI vs PowerShell. ([Microsoft L
 
 ---
 
-Se você quiser, posso montar um exemplo concreto de deploy via cada abordagem (ex: deploy de um App Service com banco de dados), para ver lado a lado qual é mais adequada ao seu cenário — quer isso?
-
-[1]: https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/create-visual-studio-deployment-project?utm_source=chatgpt.com "Create & deploy Visual Studio resource group projects - Azure Resource Manager | Microsoft Learn"
-[2]: https://docs.azure.cn/en-us/azure-resource-manager/templates/update-visual-studio-deployment-script?utm_source=chatgpt.com "Update Visual Studio's template deployment script to use Az PowerShell - Azure Resource Manager | Azure Docs"
-[3]: https://microsoft.github.io/PartsUnlimited/iac/200.2x-IaCLabsM03ARM.html?utm_source=chatgpt.com "PartsUnlimited : Deploy and Configure Azure Resources with ARM Templates"
-[4]: https://learn.microsoft.com/en-us/azure/azure-resource-manager/templates/deploy-cli?utm_source=chatgpt.com "Azure deployment templates with Azure CLI – Azure Resource Manager - Azure Resource Manager | Microsoft Learn"
-[5]: https://github.com/MicrosoftDocs/azure-docs/blob/main/articles/azure-resource-manager/bicep/deploy-cli.md?utm_source=chatgpt.com "azure-docs/articles/azure-resource-manager/bicep/deploy-cli.md at main · MicrosoftDocs/azure-docs · GitHub"
-[6]: https://learn.microsoft.com/pt-BR/cli/azure/choose-the-right-azure-command-line-tool?utm_source=chatgpt.com "Escolha a ferramenta de linha de comando certa do Azure – CLI do Azure | Microsoft Learn"
-
